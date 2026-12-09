@@ -1,6 +1,10 @@
 <div align="center">
 
-# Aran
+<a href="https://aran.ivjn.us">
+  <img src="https://raw.githubusercontent.com/aran-fs/.github/main/assets/banner.svg" alt="Aran — Encrypted Block Storage & Cross-Platform Ecosystem" width="640" />
+</a>
+
+<br />
 
 **下一代 `.Aran` 加密块存储与全平台生态**
 
