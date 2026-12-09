@@ -38,5 +38,5 @@
   <text x="329" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8">.Aran</text>
 
   <text x="168" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Roboto, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">Encrypted Block Storage &amp; Cross-Platform Ecosystem</text>
-  <text x="168" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#64748b">AES-GCM · AES-GCM-DET · FIPS 203 ML-KEM · Go / Rust / Android / Python / JS</text>
+  <text x="168" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#64748b">AES-GCM · ML-KEM (FIPS 203) · Go · Rust · Android · Python · JS</text>
 </svg>
